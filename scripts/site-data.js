@@ -248,6 +248,68 @@
         tags: ["Python", "Spark", "Airflow", "React"],
       },
     ],
+    openSource: [
+      {
+        project: "Open Policy Agent",
+        body: "Type-check the targets of with statements against schemas in the ast package.",
+        tags: ["Go", "Policy"],
+        link: "https://github.com/open-policy-agent/opa/pull/9656",
+      },
+      {
+        project: "Istio",
+        body: "CNI: skip IPv6 addresses in the ipset when IPv6 is disabled.",
+        tags: ["Go", "Networking"],
+        link: "https://github.com/istio/istio/pull/63361",
+      },
+      {
+        project: "gVisor",
+        body: "Validate rt_sigpending, getrandom, lseek and wait4 arguments in the sandboxed kernel.",
+        tags: ["Go", "Sandboxing"],
+        link: "https://github.com/gvisor/gvisor/pull/18132",
+      },
+      {
+        project: "Google OSS-Fuzz",
+        body: "Fix the jackson-datatypes-collections Guava fuzzer, which failed the build check on invalid ranges and input.",
+        tags: ["Java", "Fuzzing"],
+        link: "https://github.com/google/oss-fuzz/pull/16820",
+      },
+      {
+        project: "Google OSV-SCALIBR",
+        body: "Use the dpkg source version when matching vulnerabilities by source name.",
+        tags: ["Go", "Security"],
+        link: "https://github.com/google/osv-scalibr/pull/2711",
+      },
+      {
+        project: "Open Policy Agent",
+        body: "Make opa test --bench benchmark each parameterized test case on its own.",
+        tags: ["Go", "Testing"],
+        link: "https://github.com/open-policy-agent/opa/pull/9676",
+      },
+      {
+        project: "HashiCorp terraform-plugin-log",
+        body: "Prevent concurrent map writes when masking field values.",
+        tags: ["Go", "Terraform"],
+        link: "https://github.com/hashicorp/terraform-plugin-log/pull/312",
+      },
+      {
+        project: "OpenResty lua-nginx-module",
+        body: "Fix shdict:ttl() returning 0 or \"not found\" right after a key expired.",
+        tags: ["C", "Nginx"],
+        link: "https://github.com/openresty/lua-nginx-module/pull/2561",
+      },
+      {
+        project: "Flower",
+        body: "Reject unsafe SecAgg+ setup and unmask requests on clients.",
+        tags: ["Python", "Federated learning"],
+        link: "https://github.com/flwrlabs/flower/pull/8644",
+      },
+      {
+        project: "Trivy checks",
+        body: "AWS-0036: show the variable name instead of its metadata in findings.",
+        tags: ["Rego", "Security"],
+        link: "https://github.com/aquasecurity/trivy-checks/pull/678",
+      },
+    ],
     credentials: [
       ["Kong Gateway Foundations", "Kong Inc.", "June 2024"],
       ["Kong Gateway Operations", "Kong Inc.", "June 2024"],
@@ -265,6 +327,7 @@
         "Hands-on with Java, Spring Boot, J2EE, Hibernate, Python, TypeScript, Node.js, NestJS, Lua, Kong, Kubernetes, Docker, Terraform, AWS, GCP, Kafka, MongoDB, PostgreSQL, MySQL, and ELK.",
       ],
       publicWork: [
+        "Merged upstream fixes in Open Policy Agent, Istio, gVisor, Google OSS-Fuzz, Google OSV-SCALIBR, HashiCorp terraform-plugin-log, OpenResty lua-nginx-module, Flower and Trivy checks.",
         "Maintained open-source contributions around Kong API Gateway, including custom plugins and service health monitoring improvements.",
         "Earned Kong Gateway Foundations and Kong Gateway Operations badges with hands-on work in OIDC, health monitoring, and troubleshooting.",
         "Built and shared projects including YoutubeToSpotifyPlaylist, Kong API Gateway plugins, and Angular dashboard experiments.",
@@ -286,6 +349,7 @@
     ["Reliable systems", "API gateways, SLOs, cloud migrations, observability, and scaling.", "#topics"],
     ["Experience", "Salesforce, Wayfair, Slice, Cisco, fintech workflows, and platform work.", "#work"],
     ["Projects", "GitHub projects, API gateway plugins, dashboards, and architecture concepts.", "#projects"],
+    ["Open source", "Merged upstream fixes in OPA, Istio, gVisor, OSS-Fuzz, and more.", "#open-source"],
     ["Resume", "A structured full resume with summary, public work, experience, skills, and education.", "./resume.html"],
     ["Contact", "Email, LinkedIn, and GitHub.", "#contact"],
   ];

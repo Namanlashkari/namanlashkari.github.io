@@ -46,6 +46,7 @@
             <a href="${pagePath(page, "#about")}">About</a>
             <a href="${pagePath(page, "#work")}">Work</a>
             <a href="${pagePath(page, "#projects")}">Projects</a>
+            <a href="${pagePath(page, "#open-source")}">Open source</a>
             <a href="./resume.html">Resume</a>
             <a href="${pagePath(page, "#contact")}">Contact</a>
             ${
@@ -99,6 +100,7 @@
             <a href="${pagePath(page, "#topics")}">Topics</a>
             <a href="${pagePath(page, "#work")}">Experience</a>
             <a href="${pagePath(page, "#projects")}">Projects</a>
+            <a href="${pagePath(page, "#open-source")}">Open source</a>
             <a href="${pagePath(page, "#contact")}">Contact</a>
           </div>
 

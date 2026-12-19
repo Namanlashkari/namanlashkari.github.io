@@ -13,6 +13,7 @@
   const collapsedCounts = {
     experience: 2,
     projects: 3,
+    openSource: 3,
   };
 
   function hiddenClassWhenCollapsed(group, index) {
@@ -233,6 +234,43 @@
     `;
   }
 
+  function renderOpenSource() {
+    return html`
+      <section id="open-source" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow"><span class="spark"></span>Open source</span>
+            <h2 class="section-title">Fixes merged upstream.</h2>
+            <p class="section-copy">
+              Bugs in open-source projects I use, fixed, tested and merged by their maintainers.
+            </p>
+          </div>
+          <div class="project-grid">
+            ${site.openSource
+              .map(
+                (fix, index) => html`
+                  <article
+                    class="project-card${hiddenClassWhenCollapsed("openSource", index)}"
+                    data-load-item="openSource"
+                    ${hiddenAttributeWhenCollapsed("openSource", index)}
+                  >
+                    <h3>${escapeHtml(fix.project)}</h3>
+                    <p>${escapeHtml(fix.body)}</p>
+                    <div class="project-meta">
+                      ${fix.tags.map((tag) => `<span class="pill">${escapeHtml(tag)}</span>`).join("")}
+                    </div>
+                    <a class="project-link" href="${escapeHtml(fix.link)}" target="_blank" rel="noopener noreferrer">View merged PR</a>
+                  </article>
+                `,
+              )
+              .join("")}
+          </div>
+          ${renderLoadButton("openSource", site.openSource.length, "PR")}
+        </div>
+      </section>
+    `;
+  }
+
   function renderContact() {
     return html`
       <section id="contact" class="contact-section">
@@ -365,6 +403,7 @@
         ${renderTopics()}
         ${renderExperience()}
         ${renderProjects()}
+        ${renderOpenSource()}
         ${renderContact()}
         ${renderFooter("home")}
         ${renderSearchDialog()}
